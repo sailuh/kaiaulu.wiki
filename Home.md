@@ -1,6 +1,7 @@
 # Github Best Practices
 
- * https://dl.acm.org/doi/10.1145/2597073.2597074 
+ * [The promises and perils of mining GitHub
+](https://dl.acm.org/doi/10.1145/2597073.2597074)
 
 ## Patches
 
@@ -8,22 +9,31 @@
 
 # Issue Labeling and Best Practices
 
- * https://dl.acm.org/doi/10.1145/1882291.1882308 
- * https://dl.acm.org/doi/10.1145/2641580.2641592
- * https://dl.acm.org/doi/10.1145/2025113.2025120
- * https://dl.acm.org/doi/10.1145/1595696.1595716
+ * [The missing links: bugs and bug-fix commits
+](https://dl.acm.org/doi/10.1145/1882291.1882308)
+ * [Filling the Gaps of Development Logs and Bug Issue Data
+](https://dl.acm.org/doi/10.1145/2641580.2641592)
+ * [ReLink: recovering links between bugs and changes
+](https://dl.acm.org/doi/10.1145/2025113.2025120)
+ * [Fair and balanced?: bias in bug-fix datasets
+](https://dl.acm.org/doi/10.1145/1595696.1595716)
 
 # Network Analysis and Best Practices 
 
- * https://ieeexplore.ieee.org/document/5362091
- * https://www.researchgate.net/publication/221656954_Validity_of_network_analyses_in_Open_Source_Projects 
+ * [Putting It All Together: Using Socio-technical Networks to Predict Failures
+](https://ieeexplore.ieee.org/document/5362091)
+ * [Validity of network analyses in Open Source Projects
+](https://www.researchgate.net/publication/221656954_Validity_of_network_analyses_in_Open_Source_Projects)
 
 
 # Other ideas 
 
- * https://dl.acm.org/doi/10.1109/COMPSAC.2010.27
- * https://dl.acm.org/doi/10.1109/SCAM.2014.29
+ * [Detect Related Bugs from Source Code Using Bug Information
+](https://dl.acm.org/doi/10.1109/COMPSAC.2010.27)
+ * [Supplementary Bug Fixes vs. Re-opened Bugs
+](https://dl.acm.org/doi/10.1109/SCAM.2014.29)
 
 # Similar efforts to this project
 
- * https://dl.acm.org/doi/abs/10.1145/3166094.3166114
+ * [On development of a framework for massive source code analysis using static code analyzers
+](https://dl.acm.org/doi/abs/10.1145/3166094.3166114)
