@@ -24,7 +24,7 @@
 ](https://ieeexplore.ieee.org/document/5362091)
  * [Validity of network analyses in Open Source Projects
 ](https://www.researchgate.net/publication/221656954_Validity_of_network_analyses_in_Open_Source_Projects)
-
+ * [Mining email social networks](https://dl.acm.org/doi/10.1145/1137983.1138016)
 
 # Other ideas 
 
