@@ -32,6 +32,7 @@
 ](https://dl.acm.org/doi/10.1109/COMPSAC.2010.27)
  * [Supplementary Bug Fixes vs. Re-opened Bugs
 ](https://dl.acm.org/doi/10.1109/SCAM.2014.29)
+ * [On measuring affects of github issues' commenters](https://dl.acm.org/doi/10.1145/3194932.3194936)
 
 # Similar efforts to this project
 
