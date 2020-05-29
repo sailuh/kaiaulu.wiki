@@ -19,6 +19,6 @@
  * https://dl.acm.org/doi/10.1109/COMPSAC.2010.27
  * https://dl.acm.org/doi/10.1109/SCAM.2014.29
 
-* Similar efforts to this project
+# Similar efforts to this project
 
  * https://dl.acm.org/doi/abs/10.1145/3166094.3166114
