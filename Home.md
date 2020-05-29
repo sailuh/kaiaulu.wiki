@@ -14,6 +14,7 @@
  * https://ieeexplore.ieee.org/document/5362091
  * https://www.researchgate.net/publication/221656954_Validity_of_network_analyses_in_Open_Source_Projects 
 
+ * [Detecting Patch Submission and Acceptance in OSS Projects](https://ieeexplore.ieee.org/document/4228663)
 # Other ideas 
 
  * https://dl.acm.org/doi/10.1109/COMPSAC.2010.27
