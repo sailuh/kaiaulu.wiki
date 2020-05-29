@@ -37,3 +37,7 @@
 
  * [On development of a framework for massive source code analysis using static code analyzers
 ](https://dl.acm.org/doi/abs/10.1145/3166094.3166114)
+
+# Repo Maintenance Best Practices
+
+ * https://devguide.ropensci.org/
