@@ -52,6 +52,10 @@
  * [When a Patch Goes Bad: Exploring the Properties of Vulnerability-Contributing Commits](https://ieeexplore.ieee.org/document/6681339)
     * Another study on Apache HTTP Server.
 
+## Security Issue Classification 
+ * [Security and Emotion: Sentiment Analysis of Security Discussions on GitHub](https://dl.acm.org/doi/pdf/10.1145/2597073.2597117) 
+    * List of security keywords to identify issues as software vulnerabilities for other analysis. 
+
 ## Misc
  * [Apache Security Report](https://blogs.apache.org/foundation/entry/apache-software-foundation-security-report)
 
