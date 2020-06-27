@@ -49,6 +49,8 @@
     * [Two SQL dump datasets of software vulnerabilities](https://eden.dei.uc.pt/~nmsa/metrics-dataset/)
  * [Fixing of Security Vulnerabilities in Open Source Projects: A Case Study of Apache HTTP Server and Apache Tomcat](https://dibt.unimol.it/staff/sscalabrino/home/files/2019/icstVulnerabilityPaper.pdf)
     * Case Study for Apache Tomcat and Apache HTTP Server. Suggests CVE data may be obtained from these projects.
+ * [When a Patch Goes Bad: Exploring the Properties of Vulnerability-Contributing Commits](https://ieeexplore.ieee.org/document/6681339)
+    * Another study on Apache HTTP Server.
 
 # Similar efforts to this project
 
