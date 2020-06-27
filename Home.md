@@ -40,8 +40,15 @@
  * [Scitools Understand Metrics](https://scitools.com/support/metrics-overview/)
 
 # Software Vulnerabilities
+
+## Datasets
+
  * [Predicting Vulnerable Components: Software Metrics vs Text Mining](https://faculty.cs.nku.edu/~waldenj/papers/issre2014-php-prediction.pdf) 
     * [Manually curated dataset of when Software Vulnerabilities are introduced and fixed](https://seam.cs.umd.edu/webvuldata/). 
+ * [Software Metrics and Security Vulnerabilities: Dataset and Exploratory Study](https://ieeexplore.ieee.org/document/7780343)
+    * [Two SQL dump datasets of software vulnerabilities](https://eden.dei.uc.pt/~nmsa/metrics-dataset/)
+ * [Fixing of Security Vulnerabilities in Open Source Projects: A Case Study of Apache HTTP Server and Apache Tomcat](https://dibt.unimol.it/staff/sscalabrino/home/files/2019/icstVulnerabilityPaper.pdf)
+    * Case Study for Apache Tomcat and Apache HTTP Server. Suggests CVE data may be obtained from these projects.
 
 # Similar efforts to this project
 
