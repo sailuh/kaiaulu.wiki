@@ -52,6 +52,9 @@
  * [When a Patch Goes Bad: Exploring the Properties of Vulnerability-Contributing Commits](https://ieeexplore.ieee.org/document/6681339)
     * Another study on Apache HTTP Server.
 
+## Misc
+ * [Apache Security Report](https://blogs.apache.org/foundation/entry/apache-software-foundation-security-report)
+
 # Similar efforts to this project
 
  * [On development of a framework for massive source code analysis using static code analyzers
