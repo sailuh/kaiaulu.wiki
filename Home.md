@@ -55,6 +55,7 @@
 ## Security Issue Classification 
  * [Security and Emotion: Sentiment Analysis of Security Discussions on GitHub](https://dl.acm.org/doi/pdf/10.1145/2597073.2597117) 
     * List of security keywords to identify issues as software vulnerabilities for other analysis. 
+    * [An Empirical Study of Security Issues Posted in Open Source Projects](https://scholarspace.manoa.hawaii.edu/bitstream/10125/50575/1/paper0688.pdf) uses this list of keywords.
 
 ## Misc
  * [Apache Security Report](https://blogs.apache.org/foundation/entry/apache-software-foundation-security-report)
