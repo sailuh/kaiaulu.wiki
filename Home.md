@@ -39,6 +39,10 @@
 # Metric Definitions
  * [Scitools Understand Metrics](https://scitools.com/support/metrics-overview/)
 
+# Software Vulnerabilities
+ * [Predicting Vulnerable Components: Software Metrics vs Text Mining](Predicting Vulnerable Components: Software Metrics vs Text Mining) 
+    * [Manually curated dataset of when Software Vulnerabilities are introduced and fixed](https://seam.cs.umd.edu/webvuldata/). 
+
 # Similar efforts to this project
 
  * [On development of a framework for massive source code analysis using static code analyzers
