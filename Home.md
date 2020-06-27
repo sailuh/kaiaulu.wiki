@@ -40,7 +40,7 @@
  * [Scitools Understand Metrics](https://scitools.com/support/metrics-overview/)
 
 # Software Vulnerabilities
- * [Predicting Vulnerable Components: Software Metrics vs Text Mining](Predicting Vulnerable Components: Software Metrics vs Text Mining) 
+ * [Predicting Vulnerable Components: Software Metrics vs Text Mining](https://faculty.cs.nku.edu/~waldenj/papers/issre2014-php-prediction.pdf) 
     * [Manually curated dataset of when Software Vulnerabilities are introduced and fixed](https://seam.cs.umd.edu/webvuldata/). 
 
 # Similar efforts to this project
