@@ -17,6 +17,7 @@
 ](https://dl.acm.org/doi/10.1145/2025113.2025120)
  * [Fair and balanced?: bias in bug-fix datasets
 ](https://dl.acm.org/doi/10.1145/1595696.1595716)
+ * [Discovering Loners and Phantoms in Commit and Issue Data](https://www.zora.uzh.ch/id/eprint/110093/)
 
 # Network Analysis and Best Practices 
 
