@@ -94,6 +94,7 @@
  * [Public git archive: a big code dataset for all](https://dl.acm.org/doi/10.1145/3196398.3196464)
  * [The Maven Dependency Graph: A Temporal Graph-Based Representation of Maven Central](https://ieeexplore.ieee.org/document/8816814)
  * [SOTorrent: Studying the Origin, Evolution, and Usage of Stack Overflow Code Snippets](https://ieeexplore.ieee.org/document/8816778)
+    * See also [SOTorrent: reconstructing and analyzing the evolution of stack overflow posts](https://dl.acm.org/doi/10.1145/3196398.3196430)
 
 # 10. Other types of Dataset
  * [A Dataset of Non-Functional Bugs](https://ieeexplore.ieee.org/document/8816810)
