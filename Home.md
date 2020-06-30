@@ -86,6 +86,8 @@
 
  * https://devguide.ropensci.org/
  * [A Large-Scale Study About Quality and Reproducibility of Jupyter Notebooks](https://ieeexplore.ieee.org/document/8816763)
+ * [I'm leaving you, Travis: a continuous integration breakup story](https://dl.acm.org/doi/10.1145/3196398.3196422)
+ * [Studying the impact of adopting continuous integration on the delivery time of pull requests](https://dl.acm.org/doi/10.1145/3196398.3196421)
 
 # 9. Big Datasets
  * [World of Code: An Infrastructure for Mining the Universe of Open Source VCS Data](https://ieeexplore.ieee.org/document/8816786)
