@@ -26,6 +26,7 @@
  * [Validity of network analyses in Open Source Projects
 ](https://www.researchgate.net/publication/221656954_Validity_of_network_analyses_in_Open_Source_Projects)
  * [Mining email social networks](https://dl.acm.org/doi/10.1145/1137983.1138016)
+ * [An Empirical Study of Multiple Names and Email Addresses in OSS Version Control Repositories](https://ieeexplore.ieee.org/document/8816766)
 
 # Other ideas 
 
