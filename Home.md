@@ -29,6 +29,8 @@
  * [An Empirical Study of Multiple Names and Email Addresses in OSS Version Control Repositories](https://ieeexplore.ieee.org/document/8816766)
 
 ## 3.1 Tools
+ * [git2net - Mining Time-Stamped Co-Editing Networks from Large git Repositories](https://ieeexplore.ieee.org/document/8816744)
+    * Tool: [Line-Level Collaboration Networks](https://github.com/gotec/git2net)
 
 
 ## 4. Other ideas 
@@ -75,8 +77,6 @@
 
  * [On development of a framework for massive source code analysis using static code analyzers
 ](https://dl.acm.org/doi/abs/10.1145/3166094.3166114)
- * [git2net - Mining Time-Stamped Co-Editing Networks from Large git Repositories](https://ieeexplore.ieee.org/document/8816744)
-    * Tool: [Line-Level Collaboration Networks](https://github.com/gotec/git2net)
 
 # 8. Repo Maintenance Best Practices
 
