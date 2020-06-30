@@ -71,3 +71,4 @@
 
 # Big Data Datasets
  * [World of Code: An Infrastructure for Mining the Universe of Open Source VCS Data](https://ieeexplore.ieee.org/document/8816786)
+ * [The Maven Dependency Graph: A Temporal Graph-Based Representation of Maven Central](https://ieeexplore.ieee.org/document/8816814)
