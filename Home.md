@@ -1,13 +1,13 @@
-# Github Best Practices
+# 1. Github Best Practices
 
  * [The promises and perils of mining GitHub
 ](https://dl.acm.org/doi/10.1145/2597073.2597074)
 
-## Patches
+## 1.1 Patches
 
  * [Detecting Patch Submission and Acceptance in OSS Projects](https://ieeexplore.ieee.org/document/4228663)
 
-# Issue Labeling and Best Practices
+# 2. Issue Labeling and Best Practices
 
  * [The missing links: bugs and bug-fix commits
 ](https://dl.acm.org/doi/10.1145/1882291.1882308)
@@ -19,7 +19,7 @@
 ](https://dl.acm.org/doi/10.1145/1595696.1595716)
  * [Discovering Loners and Phantoms in Commit and Issue Data](https://www.zora.uzh.ch/id/eprint/110093/)
 
-# Network Analysis and Best Practices 
+# 3. Collaboration and Communication Networks, and Best Practices 
 
  * [Putting It All Together: Using Socio-technical Networks to Predict Failures
 ](https://ieeexplore.ieee.org/document/5362091)
@@ -28,7 +28,10 @@
  * [Mining email social networks](https://dl.acm.org/doi/10.1145/1137983.1138016)
  * [An Empirical Study of Multiple Names and Email Addresses in OSS Version Control Repositories](https://ieeexplore.ieee.org/document/8816766)
 
-# Other ideas 
+## 3.1 Tools
+
+
+## 4. Other ideas 
 
  * [Detect Related Bugs from Source Code Using Bug Information
 ](https://dl.acm.org/doi/10.1109/COMPSAC.2010.27)
@@ -38,16 +41,16 @@
  * [An Empirical Study on the Structural Complexity Introduced by Core and Peripheral Developers in Free Software Projects](https://www.researchgate.net/publication/224193830_An_Empirical_Study_on_the_Structural_Complexity_Introduced_by_Core_and_Peripheral_Developers_in_Free_Software_Projects)
  * [Characterizing the Roles of Contributors in Open-Source Scientific Software Projects](https://ieeexplore.ieee.org/document/8816759)
 
-# Metric Definitions
+# 5. Metric Definitions
  * [Scitools Understand Metrics](https://scitools.com/support/metrics-overview/)
 
-# Software Vulnerabilities
+# 6. Software Vulnerabilities
 
-## Threats to Validity
+## 6.1 Threats to Validity
 
  *  * [Automated Software Vulnerability Assessment with Concept Drift](https://ieeexplore.ieee.org/document/8816739)
 
-## Datasets
+## 6.2 Datasets
 
  * [Predicting Vulnerable Components: Software Metrics vs Text Mining](https://faculty.cs.nku.edu/~waldenj/papers/issre2014-php-prediction.pdf) 
     * [Manually curated dataset of when Software Vulnerabilities are introduced and fixed](https://seam.cs.umd.edu/webvuldata/). 
@@ -65,22 +68,24 @@
     * List of security keywords to identify issues as software vulnerabilities for other analysis. 
     * [An Empirical Study of Security Issues Posted in Open Source Projects](https://scholarspace.manoa.hawaii.edu/bitstream/10125/50575/1/paper0688.pdf) uses this list of keywords.
 
-## Misc
+## 6.3 Misc
  * [Apache Security Report](https://blogs.apache.org/foundation/entry/apache-software-foundation-security-report)
 
-# Similar efforts to this project
+# 7. Similar efforts to this project
 
  * [On development of a framework for massive source code analysis using static code analyzers
 ](https://dl.acm.org/doi/abs/10.1145/3166094.3166114)
+ * [git2net - Mining Time-Stamped Co-Editing Networks from Large git Repositories](https://ieeexplore.ieee.org/document/8816744)
+    * Tool: [Line-Level Collaboration Networks](https://github.com/gotec/git2net)
 
-# Repo Maintenance Best Practices
+# 8. Repo Maintenance Best Practices
 
  * https://devguide.ropensci.org/
 
-# Big Data Datasets
+# 9. Big Datasets
  * [World of Code: An Infrastructure for Mining the Universe of Open Source VCS Data](https://ieeexplore.ieee.org/document/8816786)
  * [The Maven Dependency Graph: A Temporal Graph-Based Representation of Maven Central](https://ieeexplore.ieee.org/document/8816814)
  * [SOTorrent: Studying the Origin, Evolution, and Usage of Stack Overflow Code Snippets](https://ieeexplore.ieee.org/document/8816778)
 
-# Other types of Dataset
+# 10. Other types of Dataset
  * [A Dataset of Non-Functional Bugs](https://ieeexplore.ieee.org/document/8816810)
