@@ -41,6 +41,10 @@
 
 # Software Vulnerabilities
 
+## Threats to Validity
+
+ *  * [Automated Software Vulnerability Assessment with Concept Drift](https://ieeexplore.ieee.org/document/8816739)
+
 ## Datasets
 
  * [Predicting Vulnerable Components: Software Metrics vs Text Mining](https://faculty.cs.nku.edu/~waldenj/papers/issre2014-php-prediction.pdf) 
@@ -77,4 +81,4 @@
  * [SOTorrent: Studying the Origin, Evolution, and Usage of Stack Overflow Code Snippets](https://ieeexplore.ieee.org/document/8816778)
 
 # Other types of Dataset
- * [Automated Software Vulnerability Assessment with Concept Drift](https://ieeexplore.ieee.org/document/8816739)
+ * [A Dataset of Non-Functional Bugs](https://ieeexplore.ieee.org/document/8816810)
