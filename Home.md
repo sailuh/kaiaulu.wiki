@@ -65,6 +65,7 @@
     * Another study on Apache HTTP Server.
  * [A Manually-Curated Dataset of Fixes to Vulnerabilities of Open-Source Software](https://ieeexplore.ieee.org/document/8816802)
     * Dataset: https://snyk.io/vuln
+ * [VulinOSS: a dataset of security vulnerabilities in open-source systems](https://dl.acm.org/doi/10.1145/3196398.3196454)
 
 ## Security Issue Classification 
  * [Security and Emotion: Sentiment Analysis of Security Discussions on GitHub](https://dl.acm.org/doi/pdf/10.1145/2597073.2597117) 
@@ -88,6 +89,7 @@
 
 # 9. Big Datasets
  * [World of Code: An Infrastructure for Mining the Universe of Open Source VCS Data](https://ieeexplore.ieee.org/document/8816786)
+ * [Public git archive: a big code dataset for all](https://dl.acm.org/doi/10.1145/3196398.3196464)
  * [The Maven Dependency Graph: A Temporal Graph-Based Representation of Maven Central](https://ieeexplore.ieee.org/document/8816814)
  * [SOTorrent: Studying the Origin, Evolution, and Usage of Stack Overflow Code Snippets](https://ieeexplore.ieee.org/document/8816778)
 
