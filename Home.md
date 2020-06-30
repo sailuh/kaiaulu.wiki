@@ -68,3 +68,6 @@
 # Repo Maintenance Best Practices
 
  * https://devguide.ropensci.org/
+
+# Big Data Datasets
+ * [World of Code: An Infrastructure for Mining the Universe of Open Source VCS Data](https://ieeexplore.ieee.org/document/8816786)
