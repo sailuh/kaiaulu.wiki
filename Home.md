@@ -52,6 +52,7 @@
  * [When a Patch Goes Bad: Exploring the Properties of Vulnerability-Contributing Commits](https://ieeexplore.ieee.org/document/6681339)
     * Another study on Apache HTTP Server.
  * [A Manually-Curated Dataset of Fixes to Vulnerabilities of Open-Source Software](https://ieeexplore.ieee.org/document/8816802)
+    * Dataset: https://snyk.io/vuln
 
 ## Security Issue Classification 
  * [Security and Emotion: Sentiment Analysis of Security Discussions on GitHub](https://dl.acm.org/doi/pdf/10.1145/2597073.2597117) 
