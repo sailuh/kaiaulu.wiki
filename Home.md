@@ -42,6 +42,7 @@
  * [On measuring affects of github issues' commenters](https://dl.acm.org/doi/10.1145/3194932.3194936)
  * [An Empirical Study on the Structural Complexity Introduced by Core and Peripheral Developers in Free Software Projects](https://www.researchgate.net/publication/224193830_An_Empirical_Study_on_the_Structural_Complexity_Introduced_by_Core_and_Peripheral_Developers_in_Free_Software_Projects)
  * [Characterizing the Roles of Contributors in Open-Source Scientific Software Projects](https://ieeexplore.ieee.org/document/8816759)
+ * [Exploratory Study of Slack Q&A Chats as a Mining Source for Software Engineering Tools](https://ieeexplore.ieee.org/document/8816749)
 
 # 5. Metric Definitions
  * [Scitools Understand Metrics](https://scitools.com/support/metrics-overview/)
@@ -81,6 +82,7 @@
 # 8. Repo Maintenance Best Practices
 
  * https://devguide.ropensci.org/
+ * [A Large-Scale Study About Quality and Reproducibility of Jupyter Notebooks](https://ieeexplore.ieee.org/document/8816763)
 
 # 9. Big Datasets
  * [World of Code: An Infrastructure for Mining the Universe of Open Source VCS Data](https://ieeexplore.ieee.org/document/8816786)
@@ -89,3 +91,4 @@
 
 # 10. Other types of Dataset
  * [A Dataset of Non-Functional Bugs](https://ieeexplore.ieee.org/document/8816810)
+ * [SeSaMe: A Data Set of Semantically Similar Java Methods](https://ieeexplore.ieee.org/document/8816817)
