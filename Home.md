@@ -35,6 +35,10 @@
 ## 3.1 User Networks 
  * [User and developer mediation in an Open Source Software community: Boundary spanning through cross participation in online discussions](https://www.sciencedirect.com/science/article/abs/pii/S1071581907001437)
     * "several key participants act as boundary spanners between the user and the developer communities. This emerging role is characterized by cross-participation in parallel same-topic discussions in both mailing-lists, cohesion between cross-participants, the occupation of a central position in the social network linking users and developers, as well as active, distinctive and adapted contributions"
+ * [Joining Free/Open Source Software Communities: An Analysis of Newbies' First Interactions on Project Mailing Lists](https://ieeexplore.ieee.org/abstract/document/5718853)
+    * "We found that nearly 80% of newbie posts received replies, and that receiving timely responses, especially within 48 hours, was positively correlated with future participation. We also found that while the majority of interactions were positive, 1.5% of responses were rude or hostile."
+ * [Newcomer integration and learning in technical support communities for open source software](https://dl.acm.org/doi/abs/10.1145/2389176.2389186)
+    * "We found that one third of newcomers' transition into a role of help givers in the community and demonstrate evidence of learning."
 
 ## 3.2 Tools
  * [git2net - Mining Time-Stamped Co-Editing Networks from Large git Repositories](https://ieeexplore.ieee.org/document/8816744)
