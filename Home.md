@@ -55,6 +55,7 @@
  * [An Empirical Study on the Structural Complexity Introduced by Core and Peripheral Developers in Free Software Projects](https://www.researchgate.net/publication/224193830_An_Empirical_Study_on_the_Structural_Complexity_Introduced_by_Core_and_Peripheral_Developers_in_Free_Software_Projects)
  * [Characterizing the Roles of Contributors in Open-Source Scientific Software Projects](https://ieeexplore.ieee.org/document/8816759)
  * [Exploratory Study of Slack Q&A Chats as a Mining Source for Software Engineering Tools](https://ieeexplore.ieee.org/document/8816749)
+ * [Exploring the patterns of social behavior in GitHub]](https://dl.acm.org/doi/abs/10.1145/2666539.2666571)
 
 # 5. Metric Definitions
  * [Scitools Understand Metrics](https://scitools.com/support/metrics-overview/)
