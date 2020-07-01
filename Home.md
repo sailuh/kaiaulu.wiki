@@ -32,7 +32,11 @@
  * [Episodic volunteering in open source communities](https://dl.acm.org/doi/abs/10.1145/2915970.2915972)
     * "Episodic volunteers, who prefer short term engagement to habitual contributions, are present in Free/Libre and Open Source Software (FLOSS) communities."
 
-## 3.1 Tools
+## 3.1 User Networks 
+ * [User and developer mediation in an Open Source Software community: Boundary spanning through cross participation in online discussions](https://www.sciencedirect.com/science/article/abs/pii/S1071581907001437)
+    * "several key participants act as boundary spanners between the user and the developer communities. This emerging role is characterized by cross-participation in parallel same-topic discussions in both mailing-lists, cohesion between cross-participants, the occupation of a central position in the social network linking users and developers, as well as active, distinctive and adapted contributions"
+
+## 3.2 Tools
  * [git2net - Mining Time-Stamped Co-Editing Networks from Large git Repositories](https://ieeexplore.ieee.org/document/8816744)
     * Tool: [Line-Level Collaboration Networks](https://github.com/gotec/git2net)
 
