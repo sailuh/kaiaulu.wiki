@@ -18,8 +18,6 @@
  * [Fair and balanced?: bias in bug-fix datasets
 ](https://dl.acm.org/doi/10.1145/1595696.1595716)
  * [Discovering Loners and Phantoms in Commit and Issue Data](https://www.zora.uzh.ch/id/eprint/110093/)
- * [Communication in open source software development mailing lists](https://ieeexplore.ieee.org/abstract/document/6624039)
-    * "Our investigation reveals that implementation details are discussed only in about 35% of the threads, and that a range of other topics is discussed. Moreover, core developers participate in less than 75% of the threads. We observed that the development mailing list is not the main player in OSS project communication, as it also includes other channels such as the issue repository."
 
 # 3. Collaboration and Communication Networks, and Best Practices 
 
@@ -29,6 +27,8 @@
 ](https://www.researchgate.net/publication/221656954_Validity_of_network_analyses_in_Open_Source_Projects)
  * [Mining email social networks](https://dl.acm.org/doi/10.1145/1137983.1138016)
  * [An Empirical Study of Multiple Names and Email Addresses in OSS Version Control Repositories](https://ieeexplore.ieee.org/document/8816766)
+ * [Communication in open source software development mailing lists](https://ieeexplore.ieee.org/abstract/document/6624039)
+    * "Our investigation reveals that implementation details are discussed only in about 35% of the threads, and that a range of other topics is discussed. Moreover, core developers participate in less than 75% of the threads. We observed that the development mailing list is not the main player in OSS project communication, as it also includes other channels such as the issue repository."
 
 ## 3.1 Tools
  * [git2net - Mining Time-Stamped Co-Editing Networks from Large git Repositories](https://ieeexplore.ieee.org/document/8816744)
