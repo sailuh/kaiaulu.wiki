@@ -82,12 +82,15 @@
     * Dataset: https://snyk.io/vuln
  * [VulinOSS: a dataset of security vulnerabilities in open-source systems](https://dl.acm.org/doi/10.1145/3196398.3196454)
 
-## Security Issue Classification 
+## 6.3 Security Issue Classification 
  * [Security and Emotion: Sentiment Analysis of Security Discussions on GitHub](https://dl.acm.org/doi/pdf/10.1145/2597073.2597117) 
     * List of security keywords to identify issues as software vulnerabilities for other analysis. 
     * [An Empirical Study of Security Issues Posted in Open Source Projects](https://scholarspace.manoa.hawaii.edu/bitstream/10125/50575/1/paper0688.pdf) uses this list of keywords.
 
-## 6.3 Misc
+## 6.4 Culture
+ * [An empirical study of security culture in open source software communities](https://dl.acm.org/doi/abs/10.1145/3341161.3343520)
+
+## 6.5 Misc
  * [Apache Security Report](https://blogs.apache.org/foundation/entry/apache-software-foundation-security-report)
  * [ConPan: A Tool to Analyze Packages in Software Containers](https://ieeexplore.ieee.org/document/8816741)
 
