@@ -31,6 +31,8 @@
     * "Our investigation reveals that implementation details are discussed only in about 35% of the threads, and that a range of other topics is discussed. Moreover, core developers participate in less than 75% of the threads. We observed that the development mailing list is not the main player in OSS project communication, as it also includes other channels such as the issue repository."
  * [Episodic volunteering in open source communities](https://dl.acm.org/doi/abs/10.1145/2915970.2915972)
     * "Episodic volunteers, who prefer short term engagement to habitual contributions, are present in Free/Libre and Open Source Software (FLOSS) communities."
+ * [Let's talk about it: evaluating contributions through discussion in GitHub](https://dl.acm.org/doi/abs/10.1145/2635868.2635882)
+    *  Pull Request discussion analysis and interviews with Github developers.
 
 ## 3.1 User Networks 
  * [User and developer mediation in an Open Source Software community: Boundary spanning through cross participation in online discussions](https://www.sciencedirect.com/science/article/abs/pii/S1071581907001437)
@@ -55,7 +57,7 @@
  * [An Empirical Study on the Structural Complexity Introduced by Core and Peripheral Developers in Free Software Projects](https://www.researchgate.net/publication/224193830_An_Empirical_Study_on_the_Structural_Complexity_Introduced_by_Core_and_Peripheral_Developers_in_Free_Software_Projects)
  * [Characterizing the Roles of Contributors in Open-Source Scientific Software Projects](https://ieeexplore.ieee.org/document/8816759)
  * [Exploratory Study of Slack Q&A Chats as a Mining Source for Software Engineering Tools](https://ieeexplore.ieee.org/document/8816749)
- * [Exploring the patterns of social behavior in GitHub]](https://dl.acm.org/doi/abs/10.1145/2666539.2666571)
+ * [Exploring the patterns of social behavior in GitHub](https://dl.acm.org/doi/abs/10.1145/2666539.2666571)
 
 # 5. Metric Definitions
  * [Scitools Understand Metrics](https://scitools.com/support/metrics-overview/)
