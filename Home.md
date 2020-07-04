@@ -99,6 +99,7 @@
  * [On development of a framework for massive source code analysis using static code analyzers
 ](https://dl.acm.org/doi/abs/10.1145/3166094.3166114)
  * [Boa Meets Python: A Boa Dataset of Data Science Software in Python Language](https://ieeexplore.ieee.org/document/8816757)
+ * [The SmartSHARK Ecosystem for Software Repository Mining](https://arxiv.org/abs/2001.01606) - ICSE 2020 Demo Track
 
 # 8. Repo Maintenance Best Practices
 
