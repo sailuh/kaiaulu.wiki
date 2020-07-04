@@ -62,9 +62,15 @@
  * [Characterizing the Roles of Contributors in Open-Source Scientific Software Projects](https://ieeexplore.ieee.org/document/8816759)
  * [Exploratory Study of Slack Q&A Chats as a Mining Source for Software Engineering Tools](https://ieeexplore.ieee.org/document/8816749)
  * [Exploring the patterns of social behavior in GitHub](https://dl.acm.org/doi/abs/10.1145/2666539.2666571)
+ * [Commit Bubbles](https://ieeexplore.ieee.org/document/7203030)
 
-# 5. Metric Definitions
+# 5. Metrics 
+
+## 5.1 Definitions
  * [Scitools Understand Metrics](https://scitools.com/support/metrics-overview/)
+
+## 5.2 Performance
+ * [Rapid Multi-Purpose, Multi-Commit Code Analysis](https://ieeexplore.ieee.org/document/7203031)
 
 # 6. Software Vulnerabilities
 
