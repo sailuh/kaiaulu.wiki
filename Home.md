@@ -33,6 +33,8 @@
     * "Episodic volunteers, who prefer short term engagement to habitual contributions, are present in Free/Libre and Open Source Software (FLOSS) communities."
  * [Let's talk about it: evaluating contributions through discussion in GitHub](https://dl.acm.org/doi/abs/10.1145/2635868.2635882)
     *  Pull Request discussion analysis and interviews with Github developers.
+ * [Who is the expert? combining intention and knowledge of online discussants in collaborative RE tasks](https://dl.acm.org/doi/10.1145/2591062.2591103)
+    * "address the problem of expert finding in mailing-list discussions"
 
 ## 3.1 User Networks 
  * [User and developer mediation in an Open Source Software community: Boundary spanning through cross participation in online discussions](https://www.sciencedirect.com/science/article/abs/pii/S1071581907001437)
