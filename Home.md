@@ -41,6 +41,8 @@
     * "We found that nearly 80% of newbie posts received replies, and that receiving timely responses, especially within 48 hours, was positively correlated with future participation. We also found that while the majority of interactions were positive, 1.5% of responses were rude or hostile."
  * [Newcomer integration and learning in technical support communities for open source software](https://dl.acm.org/doi/abs/10.1145/2389176.2389186)
     * "We found that one third of newcomers' transition into a role of help givers in the community and demonstrate evidence of learning."
+ * [Understanding the process of participating in open source communities](https://dl.acm.org/doi/abs/10.1109/FLOSS.2009.5071352)
+    * "the number of active developers does not change significantly when the total number of committers increases for the selected OSS projects."
 
 ## 3.2 Tools
  * [git2net - Mining Time-Stamped Co-Editing Networks from Large git Repositories](https://ieeexplore.ieee.org/document/8816744)
