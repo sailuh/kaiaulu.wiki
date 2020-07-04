@@ -36,6 +36,8 @@
     *  Pull Request discussion analysis and interviews with Github developers.
  * [Who is the expert? combining intention and knowledge of online discussants in collaborative RE tasks](https://dl.acm.org/doi/10.1145/2591062.2591103)
     * "address the problem of expert finding in mailing-list discussions"
+ * [Inter-Package Dependency Networks in Open-Source Software](https://arxiv.org/abs/cs/0411096)
+ * [Assessing Code Authorship: The Case of the Linux Kernel](https://link.springer.com/chapter/10.1007%2F978-3-319-57735-7_15)
 
 ## 3.1 User Networks 
  * [User and developer mediation in an Open Source Software community: Boundary spanning through cross participation in online discussions](https://www.sciencedirect.com/science/article/abs/pii/S1071581907001437)
@@ -46,6 +48,8 @@
     * "We found that one third of newcomers' transition into a role of help givers in the community and demonstrate evidence of learning."
  * [Understanding the process of participating in open source communities](https://dl.acm.org/doi/abs/10.1109/FLOSS.2009.5071352)
     * "the number of active developers does not change significantly when the total number of committers increases for the selected OSS projects."
+ * [Core-Periphery Communication and the Success of Free/Libre Open Source Software Projects](https://link.springer.com/chapter/10.1007%2F978-3-319-39225-7_4)
+    * "An innovation of the paper is that use of inclusive pronouns is measured using natural language processing techniques. We find that core and peripheral members differ in their volume of contribution and in their use of inclusive pronouns, and that volume of communication is related to project success." 
 
 ## 3.2 Tools
  * [git2net - Mining Time-Stamped Co-Editing Networks from Large git Repositories](https://ieeexplore.ieee.org/document/8816744)
@@ -64,11 +68,17 @@
  * [Exploratory Study of Slack Q&A Chats as a Mining Source for Software Engineering Tools](https://ieeexplore.ieee.org/document/8816749)
  * [Exploring the patterns of social behavior in GitHub](https://dl.acm.org/doi/abs/10.1145/2666539.2666571)
  * [Commit Bubbles](https://ieeexplore.ieee.org/document/7203030)
+ * [Who Cares About My Feature Request?](https://link.springer.com/chapter/10.1007%2F978-3-319-39225-7_7)
+ * [The Impact of a Low Level of Agreement Among Reviewers in a Code Review Process](https://link.springer.com/chapter/10.1007%2F978-3-319-39225-7_8)
+ * [Release Early, Release Often and Release on Time. An Empirical Case Study of Release Management](https://link.springer.com/chapter/10.1007%2F978-3-319-57735-7_16)
+
 
 # 5. Metrics 
 
 ## 5.1 Definitions
  * [Scitools Understand Metrics](https://scitools.com/support/metrics-overview/)
+ * [Studying the Chaos of Code Development](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.4.6780)
+    * Richard Holt File Entropy
 
 ## 5.2 Performance
  * [Rapid Multi-Purpose, Multi-Commit Code Analysis](https://ieeexplore.ieee.org/document/7203031)
@@ -107,10 +117,16 @@
 
 # 7. Similar efforts to this project
 
+## 7.1 Examples
+
  * [On development of a framework for massive source code analysis using static code analyzers
 ](https://dl.acm.org/doi/abs/10.1145/3166094.3166114)
  * [Boa Meets Python: A Boa Dataset of Data Science Software in Python Language](https://ieeexplore.ieee.org/document/8816757)
  * [The SmartSHARK Ecosystem for Software Repository Mining](https://arxiv.org/abs/2001.01606) - ICSE 2020 Demo Track
+
+## 7.2 Impact 
+ * [Adoption of Academic Tools in Open Source Communities: The Debian Case Study](https://link.springer.com/chapter/10.1007%2F978-3-319-57735-7_14)
+
 
 # 8. Repo Maintenance Best Practices
 
@@ -143,4 +159,7 @@
  * [Analyzing software engineering experiments: everything you always wanted to know but were afraid to ask](https://dl.acm.org/doi/10.1145/2889160.2891054)
  * [Writing Good Software Engineering Research Papers: Revisited](https://ieeexplore.ieee.org/document/7965369)
  * [Synthesizing qualitative research in software engineering: a critical review](https://dl.acm.org/doi/10.1145/3180155.3180235)
- * 
+
+# 14. To always keep in mind 
+ * [Confessions of a Worldly Software Miner](https://ieeexplore.ieee.org/abstract/document/7180061)
+ * [Failure is a four-letter word: a parody in empirical research](https://dl.acm.org/doi/10.1145/2020390.2020395)
