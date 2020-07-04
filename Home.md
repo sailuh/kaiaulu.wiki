@@ -18,6 +18,7 @@
  * [Fair and balanced?: bias in bug-fix datasets
 ](https://dl.acm.org/doi/10.1145/1595696.1595716)
  * [Discovering Loners and Phantoms in Commit and Issue Data](https://www.zora.uzh.ch/id/eprint/110093/)
+ * [Traceability in the wild: automatically augmenting incomplete trace links](https://dl.acm.org/doi/10.1145/3180155.3180207) - Distinguished Paper ICSE'18
 
 # 3. Collaboration and Communication Networks, and Best Practices 
 
@@ -136,3 +137,10 @@
 
 # 12. Qualitative Analysis 
  * [Grounded theory in software engineering research: a critical review and guidelines](https://dl.acm.org/doi/abs/10.1145/2884781.2884833)
+
+# 13. Reproducibility and Reporting Good Practices
+ * [Using docker containers to improve reproducibility in software engineering research](https://dl.acm.org/doi/10.1145/2889160.2891057)
+ * [Analyzing software engineering experiments: everything you always wanted to know but were afraid to ask](https://dl.acm.org/doi/10.1145/2889160.2891054)
+ * [Writing Good Software Engineering Research Papers: Revisited](https://ieeexplore.ieee.org/document/7965369)
+ * [Synthesizing qualitative research in software engineering: a critical review](https://dl.acm.org/doi/10.1145/3180155.3180235)
+ * 
