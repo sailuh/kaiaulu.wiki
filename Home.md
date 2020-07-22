@@ -1,7 +1,7 @@
 # 1. Github Best Practices
 
- * [The promises and perils of mining GitHub
-](https://dl.acm.org/doi/10.1145/2597073.2597074)
+ * [The promises and perils of mining git](https://ieeexplore.ieee.org/document/5069475)
+ * [The promises and perils of mining GitHub](https://dl.acm.org/doi/10.1145/2597073.2597074)
 
 ## 1.1 Patches
 
