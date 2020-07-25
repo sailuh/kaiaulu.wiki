@@ -27,6 +27,7 @@
  * [Validity of network analyses in Open Source Projects
 ](https://www.researchgate.net/publication/221656954_Validity_of_network_analyses_in_Open_Source_Projects)
  * [Mining email social networks](https://dl.acm.org/doi/10.1145/1137983.1138016)
+ * [An empirical study on the risks of using off-the-shelf techniques for processing mailing list data](https://ieeexplore.ieee.org/abstract/document/5306383)
  * [An Empirical Study of Multiple Names and Email Addresses in OSS Version Control Repositories](https://ieeexplore.ieee.org/document/8816766)
  * [Communication in open source software development mailing lists](https://ieeexplore.ieee.org/abstract/document/6624039)
     * "Our investigation reveals that implementation details are discussed only in about 35% of the threads, and that a range of other topics is discussed. Moreover, core developers participate in less than 75% of the threads. We observed that the development mailing list is not the main player in OSS project communication, as it also includes other channels such as the issue repository."
