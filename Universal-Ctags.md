@@ -1,6 +1,6 @@
 # `ctags --list-fields`
 
-Fields control what metadata uctags will add to the parsed source code file. You can think of this flag as specifying **what columns** appear in the output file. Relevant field documentation for our use of uctags. See [the brief definition of fields](https://docs.ctags.io/en/latest/man/ctags.1.html#kinds) and also [the docs](https://docs.ctags.io/en/latest/man/ctags.1.html#letters-and-names) by searching for `--fields=[+|-]flags|*`. We use `n,e,k` to provide the start line, end line, and fields (as described next) with a single letter. These flags are hardcoded into `parse_line_type_file()` because they affect the format the parse function should expect to parse. 
+Fields control what metadata uctags will add to the parsed source code file. You can think of this flag as specifying **what columns** appear in the output file. Relevant field documentation for our use of uctags. See [the tags file format](https://docs.ctags.io/en/latest/man/ctags.1.html#tag-file-format) and also [the docs](https://docs.ctags.io/en/latest/man/ctags.1.html#letters-and-names) by searching for `--fields=[+|-]flags|*`. We use `n,e,k` to provide the start line, end line, and fields (as described next) with a single letter. These flags are hardcoded into `parse_line_type_file()` because they affect the format the parse function should expect to parse. 
 
 # `ctags --list-kinds`
 
