@@ -1,5 +1,10 @@
+# `ctags --list-fields`
+
+Fields control what metadata uctags will add to the parsed source code file. You can think of this flag as specifying "what columns" appear in the output file. Relevant field documentation for our use of uctags. See [the brief definition of fields](https://docs.ctags.io/en/latest/man/ctags.1.html#kinds) and also [the docs](https://docs.ctags.io/en/latest/man/ctags.1.html#letters-and-names) by searching for `--fields=[+|-]flags|*`. We use `n,e,k` to provide the start line, end line, and fields (as described next) with a single letter.
+
 # `ctags --list-kinds`
 
+Kinds control what source code lines will be annotated by uctags with a language entity (e.g. function, method, class, etc). You can think of this flag as specifying "what rows" appear in the output file.
 Relevant flag documentation for our use of uctags. See [the brief definition of kinds](https://docs.ctags.io/en/latest/man/ctags.1.html#kinds) and also [the docs](https://docs.ctags.io/en/latest/man/ctags.1.html#letters-and-names) by searching for `--kinds-<LANG>=[+|-]kinds|*`. Many more languages are supported by uctags, however for the scope of this work we currently only consider the languages below.
 
 ## C 
@@ -88,6 +93,4 @@ C
     v  function variables
     z  function parameters inside function definitions [off]
 ```
-
-# `ctags --list-fields`
 
