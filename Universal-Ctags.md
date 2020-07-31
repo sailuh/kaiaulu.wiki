@@ -1,6 +1,6 @@
 # `ctags --list-kinds`
 
-Relevant flag documentation for our use of uctags. See also [the docs](https://docs.ctags.io/en/latest/man/ctags.1.html#letters-and-names) by searching for `--kinds-<LANG>=[+|-]kinds|*`. Many more languages are supported by uctags, however for the scope of this work we currently only consider the languages below.
+Relevant flag documentation for our use of uctags. See [the brief definition of kinds](https://docs.ctags.io/en/latest/man/ctags.1.html#kinds) and also [the docs](https://docs.ctags.io/en/latest/man/ctags.1.html#letters-and-names) by searching for `--kinds-<LANG>=[+|-]kinds|*`. Many more languages are supported by uctags, however for the scope of this work we currently only consider the languages below.
 
 ## C 
 ```
@@ -88,3 +88,6 @@ C
     v  function variables
     z  function parameters inside function definitions [off]
 ```
+
+# `ctags --list-fields`
+
