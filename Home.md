@@ -10,6 +10,7 @@
     * Simplified Diagram of Linux Patch Development Process
  * [Socialization in an Open Source Software Community: A Socio-Technical Analysis](https://www.researchgate.net/publication/220168951_Socialization_in_an_Open_Source_Software_Community_A_Socio-Technical_Analysis)
     * Concept Diagram from Core Developers to Users in Circles
+ * [The Secret Life of Patches: A Firefox Case Study](https://ieeexplore.ieee.org/abstract/document/6385140)
 
 # 2. Issue Labeling and Best Practices
 
