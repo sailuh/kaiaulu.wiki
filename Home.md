@@ -6,9 +6,15 @@
 ## 1.1 Patches
 
  * [Detecting Patch Submission and Acceptance in OSS Projects](https://ieeexplore.ieee.org/document/4228663)
+ * [Will my patch make it? And how fast? Case study on the Linux kernel](https://ieeexplore.ieee.org/abstract/document/6624016)
+    * Simplified Diagram of Linux Patch Development Process
+ * [Socialization in an Open Source Software Community: A Socio-Technical Analysis](https://www.researchgate.net/publication/220168951_Socialization_in_an_Open_Source_Software_Community_A_Socio-Technical_Analysis)
+    * Concept Diagram from Core Developers to Users in Circles
 
 # 2. Issue Labeling and Best Practices
 
+ * [Bug Lifecycle](https://www.bugzilla.org/docs/2.18/html/lifecycle.html) 
+    * Bugzilla Conceptual Diagram 
  * [The missing links: bugs and bug-fix commits
 ](https://dl.acm.org/doi/10.1145/1882291.1882308)
  * [Filling the Gaps of Development Logs and Bug Issue Data
