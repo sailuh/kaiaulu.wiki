@@ -29,6 +29,12 @@
 
  * [What do large commits tell us?: a taxonomical study of large commits](https://dl.acm.org/doi/10.1145/1370750.1370773)
 
+## 1.4 Pull Requests
+
+ * [An insight into the pull requests of GitHub](https://dl.acm.org/doi/abs/10.1145/2597073.2597121)
+ * [Let's talk about it: evaluating contributions through discussion in GitHub](https://dl.acm.org/doi/abs/10.1145/2635868.2635882)
+    *  Pull Request discussion analysis and interviews with Github developers.
+
 # 2. Issue Labeling and Best Practices
 
  * [Bug Lifecycle](https://www.bugzilla.org/docs/2.18/html/lifecycle.html) 
@@ -57,8 +63,6 @@
     * "Our investigation reveals that implementation details are discussed only in about 35% of the threads, and that a range of other topics is discussed. Moreover, core developers participate in less than 75% of the threads. We observed that the development mailing list is not the main player in OSS project communication, as it also includes other channels such as the issue repository."
  * [Episodic volunteering in open source communities](https://dl.acm.org/doi/abs/10.1145/2915970.2915972)
     * "Episodic volunteers, who prefer short term engagement to habitual contributions, are present in Free/Libre and Open Source Software (FLOSS) communities."
- * [Let's talk about it: evaluating contributions through discussion in GitHub](https://dl.acm.org/doi/abs/10.1145/2635868.2635882)
-    *  Pull Request discussion analysis and interviews with Github developers.
  * [Who is the expert? combining intention and knowledge of online discussants in collaborative RE tasks](https://dl.acm.org/doi/10.1145/2591062.2591103)
     * "address the problem of expert finding in mailing-list discussions"
  * [Inter-Package Dependency Networks in Open-Source Software](https://arxiv.org/abs/cs/0411096)
