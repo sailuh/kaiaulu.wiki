@@ -11,6 +11,9 @@
     * Simplified Diagram of Linux Patch Development Process
  * [Socialization in an Open Source Software Community: A Socio-Technical Analysis](https://www.researchgate.net/publication/220168951_Socialization_in_an_Open_Source_Software_Community_A_Socio-Technical_Analysis)
     * Concept Diagram from Core Developers to Users in Circles
+ * [Mining CVS Repositories to Understand Open-Source Project Developer Roles
+](https://www.researchgate.net/publication/4252742_Mining_CVS_Repositories_to_Understand_Open-Source_Project_Developer_Roles)
+   * A more detailed Concept Diagram from Core Developers to Users in Circles
  * [The Secret Life of Patches: A Firefox Case Study](https://ieeexplore.ieee.org/abstract/document/6385140)
 
 ## 1.2 Centralized vs Decentralized VCS
