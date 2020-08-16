@@ -10,6 +10,7 @@
  * [Small patches get in!](https://dl.acm.org/doi/10.1145/1370750.1370767)
     * Classification of Patch Developers vs Committers
  * [Detecting Patch Submission and Acceptance in OSS Projects](https://ieeexplore.ieee.org/document/4228663)
+    * Patch Parser from MBOX files
  * [Will my patch make it? And how fast? Case study on the Linux kernel](https://ieeexplore.ieee.org/abstract/document/6624016)
     * Simplified Diagram of Linux Patch Development Process
  * [Socialization in an Open Source Software Community: A Socio-Technical Analysis](https://www.researchgate.net/publication/220168951_Socialization_in_an_Open_Source_Software_Community_A_Socio-Technical_Analysis)
