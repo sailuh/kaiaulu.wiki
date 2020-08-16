@@ -7,6 +7,8 @@
 
 ## 1.1 Patches
 
+ * [Small patches get in!](https://dl.acm.org/doi/10.1145/1370750.1370767)
+    * Classification of Patch Developers vs Committers
  * [Detecting Patch Submission and Acceptance in OSS Projects](https://ieeexplore.ieee.org/document/4228663)
  * [Will my patch make it? And how fast? Case study on the Linux kernel](https://ieeexplore.ieee.org/abstract/document/6624016)
     * Simplified Diagram of Linux Patch Development Process
@@ -16,6 +18,7 @@
 ](https://www.researchgate.net/publication/4252742_Mining_CVS_Repositories_to_Understand_Open-Source_Project_Developer_Roles)
    * A more detailed Concept Diagram from Core Developers to Users in Circles
  * [The Secret Life of Patches: A Firefox Case Study](https://ieeexplore.ieee.org/abstract/document/6385140)
+
 
 ## 1.2 Centralized vs Decentralized VCS
  * [How do centralized and distributed version control systems impact software changes?
