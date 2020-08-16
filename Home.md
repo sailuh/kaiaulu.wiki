@@ -25,6 +25,10 @@
  * [How do centralized and distributed version control systems impact software changes?
 ](https://dl.acm.org/doi/10.1145/2568225.2568322)
 
+## 1.3 Commits
+
+ * [What do large commits tell us?: a taxonomical study of large commits](https://dl.acm.org/doi/10.1145/1370750.1370773)
+
 # 2. Issue Labeling and Best Practices
 
  * [Bug Lifecycle](https://www.bugzilla.org/docs/2.18/html/lifecycle.html) 
