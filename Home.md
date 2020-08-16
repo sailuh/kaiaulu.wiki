@@ -2,6 +2,7 @@
 
  * [The promises and perils of mining git](https://ieeexplore.ieee.org/document/5069475)
  * [The promises and perils of mining GitHub](https://dl.acm.org/doi/10.1145/2597073.2597074)
+ * [Understanding source code evolution using abstract syntax tree matching](https://dl.acm.org/doi/10.1145/1083142.1083143)
 
 
 ## 1.1 Patches
