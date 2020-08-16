@@ -3,6 +3,7 @@
  * [The promises and perils of mining git](https://ieeexplore.ieee.org/document/5069475)
  * [The promises and perils of mining GitHub](https://dl.acm.org/doi/10.1145/2597073.2597074)
 
+
 ## 1.1 Patches
 
  * [Detecting Patch Submission and Acceptance in OSS Projects](https://ieeexplore.ieee.org/document/4228663)
@@ -11,6 +12,10 @@
  * [Socialization in an Open Source Software Community: A Socio-Technical Analysis](https://www.researchgate.net/publication/220168951_Socialization_in_an_Open_Source_Software_Community_A_Socio-Technical_Analysis)
     * Concept Diagram from Core Developers to Users in Circles
  * [The Secret Life of Patches: A Firefox Case Study](https://ieeexplore.ieee.org/abstract/document/6385140)
+
+## 1.2 Centralized vs Decentralized VCS
+ * [How do centralized and distributed version control systems impact software changes?
+](https://dl.acm.org/doi/10.1145/2568225.2568322)
 
 # 2. Issue Labeling and Best Practices
 
