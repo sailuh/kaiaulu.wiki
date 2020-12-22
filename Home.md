@@ -2,7 +2,6 @@
 
  * [The promises and perils of mining git](https://ieeexplore.ieee.org/document/5069475)
  * [The promises and perils of mining GitHub](https://dl.acm.org/doi/10.1145/2597073.2597074)
- * [Understanding source code evolution using abstract syntax tree matching](https://dl.acm.org/doi/10.1145/1083142.1083143)
 
 
 ## 1.1 Patches
@@ -100,6 +99,7 @@
  * [Who Cares About My Feature Request?](https://link.springer.com/chapter/10.1007%2F978-3-319-39225-7_7)
  * [The Impact of a Low Level of Agreement Among Reviewers in a Code Review Process](https://link.springer.com/chapter/10.1007%2F978-3-319-39225-7_8)
  * [Release Early, Release Often and Release on Time. An Empirical Case Study of Release Management](https://link.springer.com/chapter/10.1007%2F978-3-319-57735-7_16)
+ * [Understanding source code evolution using abstract syntax tree matching](https://dl.acm.org/doi/10.1145/1083142.1083143)
 
 
 # 5. Metrics 
