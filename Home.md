@@ -1,6 +1,6 @@
 # 1. Introduction
 
-Kaiaulu is designed on top of a few principles: 
+Kaiaulu is designed on top of mainly two principles: 
 
 ## 1.1 Familiar Interfaces
 
@@ -12,7 +12,7 @@ To aid that, as also is done in R, most data representations functions will retu
 
 This idea is extended to third-party software Kaiaulu interfaces with. Suppose you wish to understand in an open-source project how co-change relates to static code dependency. One way to do this would be to use the tools [Perceval](https://github.com/chaoss/grimoirelab-perceval) and [Depends](https://github.com/multilang-depends/depends), however, this means you now need to learn the tool's interface and reshape the data so you can combine and compare them side by side. Kaiaulu provides R functions that accept each tool's binary file path, and does that for you instead, returning tables, which you can compare.
 
-# 1.2 Project Configuration Files
+## 1.2 Project Configuration Files
 
 When analyzing open-source projects, oftentimes we need to manually inspect conventions used by its community. For example, do developers provide traceability from commits to issues by annotating their commit messages? If yes, what format do they adopt? What infrastructure does this project use? Etc.
 
