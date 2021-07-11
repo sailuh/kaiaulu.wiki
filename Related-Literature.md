@@ -2,6 +2,7 @@
 
  * [The promises and perils of mining git](https://ieeexplore.ieee.org/document/5069475)
  * [The promises and perils of mining GitHub](https://dl.acm.org/doi/10.1145/2597073.2597074)
+ * [Detecting and Characterizing Bots that Commit Code](https://dl.acm.org/doi/10.1145/3379597.3387478)
 
 
 ## 1.1 Patches
@@ -82,6 +83,8 @@
 ## 3.2 Tools
  * [git2net - Mining Time-Stamped Co-Editing Networks from Large git Repositories](https://ieeexplore.ieee.org/document/8816744)
     * Tool: [Line-Level Collaboration Networks](https://github.com/gotec/git2net)
+ * [TNM: A Tool for Mining of Socio-Technical Data from Git Repositories](https://ieeexplore.ieee.org/document/9463084)
+ * [PSIMiner: A Tool for Mining Rich Abstract Syntax Trees from Code](https://ieeexplore.ieee.org/document/9463105)
 
 
 ## 4. Other ideas 
@@ -100,6 +103,7 @@
  * [The Impact of a Low Level of Agreement Among Reviewers in a Code Review Process](https://link.springer.com/chapter/10.1007%2F978-3-319-39225-7_8)
  * [Release Early, Release Often and Release on Time. An Empirical Case Study of Release Management](https://link.springer.com/chapter/10.1007%2F978-3-319-57735-7_16)
  * [Understanding source code evolution using abstract syntax tree matching](https://dl.acm.org/doi/10.1145/1083142.1083143)
+ * [Issue ownership activity in two large software projects](https://dl.acm.org/doi/10.1145/2382756.2382786)
 
 
 # 5. Metrics 
@@ -108,6 +112,8 @@
  * [Scitools Understand Metrics](https://scitools.com/support/metrics-overview/)
  * [Studying the Chaos of Code Development](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.4.6780)
     * Richard Holt File Entropy
+ * [Visualization of Methods Changeability Based on VCS Data](https://dl.acm.org/doi/10.1145/3379597.3387451)
+    * Method co-change
 
 ## 5.2 Performance
  * [Rapid Multi-Purpose, Multi-Commit Code Analysis](https://ieeexplore.ieee.org/document/7203031)
@@ -116,7 +122,8 @@
 
 ## 6.1 Threats to Validity
 
- *  * [Automated Software Vulnerability Assessment with Concept Drift](https://ieeexplore.ieee.org/document/8816739)
+ * [Automated Software Vulnerability Assessment with Concept Drift](https://ieeexplore.ieee.org/document/8816739)
+ * [https://dl.acm.org/doi/10.1145/3379597.3387465](https://dl.acm.org/doi/10.1145/3379597.3387465)
 
 ## 6.2 Datasets
 
@@ -167,6 +174,7 @@
  * [Machine Learning Technical Debt](https://matthewmcateer.me/blog/machine-learning-technical-debt/)
 
 # 9. Big Datasets
+ * [Building the Collaboration Graph of Open-Source Software Ecosystem](https://ieeexplore.ieee.org/document/9463070)
  * [World of Code: An Infrastructure for Mining the Universe of Open Source VCS Data](https://ieeexplore.ieee.org/document/8816786)
  * [Public git archive: a big code dataset for all](https://dl.acm.org/doi/10.1145/3196398.3196464)
  * [The Maven Dependency Graph: A Temporal Graph-Based Representation of Maven Central](https://ieeexplore.ieee.org/document/8816814)
@@ -177,6 +185,8 @@
  * [A Dataset of Non-Functional Bugs](https://ieeexplore.ieee.org/document/8816810)
  * [SeSaMe: A Data Set of Semantically Similar Java Methods](https://ieeexplore.ieee.org/document/8816817)
  * [CROP: linking code reviews to source code changes](https://dl.acm.org/doi/10.1145/3196398.3196466)
+ * [Mining DEV for social and technical insights about software development](https://ieeexplore.ieee.org/document/9463115)
+ * [Technical Debt in the Peer-Review Documentation of R Packages: a rOpenSci Case Study](https://ieeexplore.ieee.org/document/9463083)
 
 # 11. Architectural Flaws
  * [Identifying design problems in the source code: a grounded theory](https://dl.acm.org/doi/10.1145/3180155.3180239)
@@ -191,5 +201,7 @@
  * [Synthesizing qualitative research in software engineering: a critical review](https://dl.acm.org/doi/10.1145/3180155.3180235)
 
 # 14. To always keep in mind 
+ * [Sampling Projects in GitHub for MSR Studies](https://ieeexplore.ieee.org/document/9463094)
  * [Confessions of a Worldly Software Miner](https://ieeexplore.ieee.org/abstract/document/7180061)
  * [Failure is a four-letter word: a parody in empirical research](https://dl.acm.org/doi/10.1145/2020390.2020395)
+ * [Ethical Mining: A Case Study on MSR Mining Challenges](https://dl.acm.org/doi/10.1145/3379597.3387462)
