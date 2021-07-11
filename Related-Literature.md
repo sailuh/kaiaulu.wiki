@@ -34,6 +34,7 @@
  * [An insight into the pull requests of GitHub](https://dl.acm.org/doi/abs/10.1145/2597073.2597121)
  * [Let's talk about it: evaluating contributions through discussion in GitHub](https://dl.acm.org/doi/abs/10.1145/2635868.2635882)
     *  Pull Request discussion analysis and interviews with Github developers.
+ * [On the Shoulders of Giants: A New Dataset for Pull-based Development Research](https://dl.acm.org/doi/10.1145/3379597.3387489)
 
 # 2. Issue Labeling and Best Practices
 
@@ -138,6 +139,7 @@
  * [A Manually-Curated Dataset of Fixes to Vulnerabilities of Open-Source Software](https://ieeexplore.ieee.org/document/8816802)
     * Dataset: https://snyk.io/vuln
  * [VulinOSS: a dataset of security vulnerabilities in open-source systems](https://dl.acm.org/doi/10.1145/3196398.3196454)
+ * [A C/C++ Code Vulnerability Dataset with Code Changes and CVE Summaries](https://dl.acm.org/doi/10.1145/3379597.3387501)
 
 ## 6.3 Security Issue Classification 
  * [Security and Emotion: Sentiment Analysis of Security Discussions on GitHub](https://dl.acm.org/doi/pdf/10.1145/2597073.2597117) 
@@ -205,3 +207,9 @@
  * [Confessions of a Worldly Software Miner](https://ieeexplore.ieee.org/abstract/document/7180061)
  * [Failure is a four-letter word: a parody in empirical research](https://dl.acm.org/doi/10.1145/2020390.2020395)
  * [Ethical Mining: A Case Study on MSR Mining Challenges](https://dl.acm.org/doi/10.1145/3379597.3387462)
+
+# 15. Text Mining VCS and Issue Trackers
+ * [Predicting Good Configurations for GitHub and Stack Overflow Topic Models](https://ieeexplore.ieee.org/document/8816780)
+ * [SeSaMe: A Data Set of Semantically Similar Java Methods](https://ieeexplore.ieee.org/document/8816817)
+ * [Natural language or not (NLON): a package for software engineering text analysis pipeline](https://dl.acm.org/doi/10.1145/3196398.3196444)
+    * R Package
