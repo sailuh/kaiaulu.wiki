@@ -31,6 +31,7 @@
 
 ## 1.4 Pull Requests
 
+ * [An exploratory study of the pull-based software development model](https://dl.acm.org/doi/10.1145/2568225.2568260)
  * [An insight into the pull requests of GitHub](https://dl.acm.org/doi/abs/10.1145/2597073.2597121)
  * [Let's talk about it: evaluating contributions through discussion in GitHub](https://dl.acm.org/doi/abs/10.1145/2635868.2635882)
     *  Pull Request discussion analysis and interviews with Github developers.
