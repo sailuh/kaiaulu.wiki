@@ -1,6 +1,6 @@
-# File 
+# Types of Dependencies
 
-# Function
+https://github.com/multilang-depends/depends/blob/master/doc/dependency_types.md
 
 # Sample DSM.JSON output:
 
