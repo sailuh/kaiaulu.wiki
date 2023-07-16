@@ -175,6 +175,7 @@
  * [I'm leaving you, Travis: a continuous integration breakup story](https://dl.acm.org/doi/10.1145/3196398.3196422)
  * [Studying the impact of adopting continuous integration on the delivery time of pull requests](https://dl.acm.org/doi/10.1145/3196398.3196421)
  * [Machine Learning Technical Debt](https://matthewmcateer.me/blog/machine-learning-technical-debt/)
+ * [Creating Evolving Project Data Sets in Software Engineering](https://link.springer.com/chapter/10.1007/978-3-030-26574-8_1)
 
 # 9. Big Datasets
  * [Building the Collaboration Graph of Open-Source Software Ecosystem](https://ieeexplore.ieee.org/document/9463070)
