@@ -3,6 +3,7 @@
  * [The promises and perils of mining git](https://ieeexplore.ieee.org/document/5069475)
  * [The promises and perils of mining GitHub](https://dl.acm.org/doi/10.1145/2597073.2597074)
  * [Detecting and Characterizing Bots that Commit Code](https://dl.acm.org/doi/10.1145/3379597.3387478)
+ * [Findings from GitHub: methods, datasets and limitations](https://ieeexplore.ieee.org/abstract/document/7832894)
 
 
 ## 1.1 Patches
