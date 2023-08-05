@@ -53,14 +53,21 @@
  * [Discovering Loners and Phantoms in Commit and Issue Data](https://www.zora.uzh.ch/id/eprint/110093/)
  * [Traceability in the wild: automatically augmenting incomplete trace links](https://dl.acm.org/doi/10.1145/3180155.3180207) - Distinguished Paper ICSE'18
 
-# 3. Collaboration and Communication Networks, and Best Practices 
+# 3. Socio-Technical Networks, and Best Practices 
 
- * [Putting It All Together: Using Socio-technical Networks to Predict Failures
-](https://ieeexplore.ieee.org/document/5362091)
+## 3.1 Best Practices
+
+ * [Social science theories in software engineering research](https://dl.acm.org/doi/10.1145/3510003.3510076)
+ * [Socio-technical developer networks: should we trust our measurements?](https://dl.acm.org/doi/10.1145/1985793.1985832)
  * [Validity of network analyses in Open Source Projects
 ](https://www.researchgate.net/publication/221656954_Validity_of_network_analyses_in_Open_Source_Projects)
  * [Mining email social networks](https://dl.acm.org/doi/10.1145/1137983.1138016)
  * [An empirical study on the risks of using off-the-shelf techniques for processing mailing list data](https://ieeexplore.ieee.org/abstract/document/5306383)
+
+## 3.2 Applications
+
+ * [Putting It All Together: Using Socio-technical Networks to Predict Failures
+](https://ieeexplore.ieee.org/document/5362091)
  * [An Empirical Study of Multiple Names and Email Addresses in OSS Version Control Repositories](https://ieeexplore.ieee.org/document/8816766)
  * [Communication in open source software development mailing lists](https://ieeexplore.ieee.org/abstract/document/6624039)
     * "Our investigation reveals that implementation details are discussed only in about 35% of the threads, and that a range of other topics is discussed. Moreover, core developers participate in less than 75% of the threads. We observed that the development mailing list is not the main player in OSS project communication, as it also includes other channels such as the issue repository."
@@ -71,7 +78,7 @@
  * [Inter-Package Dependency Networks in Open-Source Software](https://arxiv.org/abs/cs/0411096)
  * [Assessing Code Authorship: The Case of the Linux Kernel](https://link.springer.com/chapter/10.1007%2F978-3-319-57735-7_15)
 
-## 3.1 User Networks 
+## 3.3 User Networks 
  * [User and developer mediation in an Open Source Software community: Boundary spanning through cross participation in online discussions](https://www.sciencedirect.com/science/article/abs/pii/S1071581907001437)
     * "several key participants act as boundary spanners between the user and the developer communities. This emerging role is characterized by cross-participation in parallel same-topic discussions in both mailing-lists, cohesion between cross-participants, the occupation of a central position in the social network linking users and developers, as well as active, distinctive and adapted contributions"
  * [Joining Free/Open Source Software Communities: An Analysis of Newbies' First Interactions on Project Mailing Lists](https://ieeexplore.ieee.org/abstract/document/5718853)
@@ -83,13 +90,17 @@
  * [Core-Periphery Communication and the Success of Free/Libre Open Source Software Projects](https://link.springer.com/chapter/10.1007%2F978-3-319-39225-7_4)
     * "An innovation of the paper is that use of inclusive pronouns is measured using natural language processing techniques. We find that core and peripheral members differ in their volume of contribution and in their use of inclusive pronouns, and that volume of communication is related to project success." 
 
-## 3.2 Tools
+## 3.4 Tools
  * [Candoia: A Platform for Building and Sharing Mining Software Repositories Tools as Apps](https://ieeexplore.ieee.org/document/7962355)
  * [git2net - Mining Time-Stamped Co-Editing Networks from Large git Repositories](https://ieeexplore.ieee.org/document/8816744)
     * Tool: [Line-Level Collaboration Networks](https://github.com/gotec/git2net)
  * [TNM: A Tool for Mining of Socio-Technical Data from Git Repositories](https://ieeexplore.ieee.org/document/9463084)
  * [PSIMiner: A Tool for Mining Rich Abstract Syntax Trees from Code](https://ieeexplore.ieee.org/document/9463105)
 
+## 3.5 Motifs
+
+ * [Network Motifs: Simple Building Blocks of Complex Networks](https://www.science.org/doi/abs/10.1126/science.298.5594.824)
+ * [Network motifs in computational graphs: A case study in software architecture](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.72.026107)
 
 ## 4. Other ideas 
 
@@ -211,6 +222,7 @@
  * [Synthesizing qualitative research in software engineering: a critical review](https://dl.acm.org/doi/10.1145/3180155.3180235)
 
 # 14. To always keep in mind 
+ * [The art and practice of data science pipelines: A comprehensive study of data science pipelines in theory, in-the-small, and in-the-large](https://dl.acm.org/doi/10.1145/3510003.3510057)
  * [Sampling Projects in GitHub for MSR Studies](https://ieeexplore.ieee.org/document/9463094)
  * [Findings from GitHub: Methods, Datasets and Limitations](https://ieeexplore.ieee.org/document/7832894)
  * [Confessions of a Worldly Software Miner](https://ieeexplore.ieee.org/abstract/document/7180061)
