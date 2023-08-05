@@ -84,6 +84,7 @@
     * "An innovation of the paper is that use of inclusive pronouns is measured using natural language processing techniques. We find that core and peripheral members differ in their volume of contribution and in their use of inclusive pronouns, and that volume of communication is related to project success." 
 
 ## 3.2 Tools
+ * [Candoia: A Platform for Building and Sharing Mining Software Repositories Tools as Apps](https://ieeexplore.ieee.org/document/7962355)
  * [git2net - Mining Time-Stamped Co-Editing Networks from Large git Repositories](https://ieeexplore.ieee.org/document/8816744)
     * Tool: [Line-Level Collaboration Networks](https://github.com/gotec/git2net)
  * [TNM: A Tool for Mining of Socio-Technical Data from Git Repositories](https://ieeexplore.ieee.org/document/9463084)
@@ -130,6 +131,8 @@
 
 ## 6.2 Datasets
 
+ * [Standing on Shoulders or Feet? The Usage of the MSR Data Papers](https://ieeexplore.ieee.org/document/8816806)
+ * [STRESS: A Semi-Automated, Fully Replicable Approach for Project Selection](https://ieeexplore.ieee.org/document/8170095)
  * [Predicting Vulnerable Components: Software Metrics vs Text Mining](https://faculty.cs.nku.edu/~waldenj/papers/issre2014-php-prediction.pdf) 
     * [Manually curated dataset of when Software Vulnerabilities are introduced and fixed](https://seam.cs.umd.edu/webvuldata/). 
  * [Software Metrics and Security Vulnerabilities: Dataset and Exploratory Study](https://ieeexplore.ieee.org/document/7780343)
@@ -193,6 +196,7 @@
  * [CROP: linking code reviews to source code changes](https://dl.acm.org/doi/10.1145/3196398.3196466)
  * [Mining DEV for social and technical insights about software development](https://ieeexplore.ieee.org/document/9463115)
  * [Technical Debt in the Peer-Review Documentation of R Packages: a rOpenSci Case Study](https://ieeexplore.ieee.org/document/9463083)
+ * [A historical dataset of software engineering conferences](https://ieeexplore.ieee.org/document/6624051)
 
 # 11. Architectural Flaws
  * [Identifying design problems in the source code: a grounded theory](https://dl.acm.org/doi/10.1145/3180155.3180239)
@@ -208,9 +212,11 @@
 
 # 14. To always keep in mind 
  * [Sampling Projects in GitHub for MSR Studies](https://ieeexplore.ieee.org/document/9463094)
+ * [Findings from GitHub: Methods, Datasets and Limitations](https://ieeexplore.ieee.org/document/7832894)
  * [Confessions of a Worldly Software Miner](https://ieeexplore.ieee.org/abstract/document/7180061)
  * [Failure is a four-letter word: a parody in empirical research](https://dl.acm.org/doi/10.1145/2020390.2020395)
  * [Ethical Mining: A Case Study on MSR Mining Challenges](https://dl.acm.org/doi/10.1145/3379597.3387462)
+ * [Escaping the Time Pit: Pitfalls and Guidelines for Using Time-Based Git Data](https://ieeexplore.ieee.org/document/9463113)
 
 # 15. Text Mining VCS and Issue Trackers
  * [Predicting Good Configurations for GitHub and Stack Overflow Topic Models](https://ieeexplore.ieee.org/document/8816780)
