@@ -164,6 +164,7 @@
  * [Boa Meets Python: A Boa Dataset of Data Science Software in Python Language](https://ieeexplore.ieee.org/document/8816757)
  * [The SmartSHARK Ecosystem for Software Repository Mining](https://arxiv.org/abs/2001.01606) - ICSE 2020 Demo Track
    * See also [Addressing problems with replicability and validity of repository mining studies through a smart data platform](https://link.springer.com/article/10.1007%2Fs10664-017-9537-x)
+ * [Replicating Data Pipelines with GrimoireLab](https://arxiv.org/abs/2205.02727v1)
 
 ## 7.2 Impact 
  * [Adoption of Academic Tools in Open Source Communities: The Debian Case Study](https://link.springer.com/chapter/10.1007%2F978-3-319-57735-7_14)
