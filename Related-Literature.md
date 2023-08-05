@@ -5,6 +5,7 @@
  * [Detecting and Characterizing Bots that Commit Code](https://dl.acm.org/doi/10.1145/3379597.3387478)
  * [Findings from GitHub: methods, datasets and limitations](https://ieeexplore.ieee.org/abstract/document/7832894)
  * [Escaping the Time Pit: Pitfalls and Guidelines for Using Time-Based Git Data](https://ieeexplore.ieee.org/document/9463113)
+ * [Sampling Projects in GitHub for MSR Studies](https://ieeexplore.ieee.org/document/9463094)
 
 ## 1.1 Patches
 
@@ -223,8 +224,6 @@
 
 # 14. To always keep in mind 
  * [The art and practice of data science pipelines: A comprehensive study of data science pipelines in theory, in-the-small, and in-the-large](https://dl.acm.org/doi/10.1145/3510003.3510057)
- * [Sampling Projects in GitHub for MSR Studies](https://ieeexplore.ieee.org/document/9463094)
- * [Findings from GitHub: Methods, Datasets and Limitations](https://ieeexplore.ieee.org/document/7832894)
  * [Confessions of a Worldly Software Miner](https://ieeexplore.ieee.org/abstract/document/7180061)
  * [Failure is a four-letter word: a parody in empirical research](https://dl.acm.org/doi/10.1145/2020390.2020395)
  * [Ethical Mining: A Case Study on MSR Mining Challenges](https://dl.acm.org/doi/10.1145/3379597.3387462)
