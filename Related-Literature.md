@@ -4,7 +4,7 @@
  * [The promises and perils of mining GitHub](https://dl.acm.org/doi/10.1145/2597073.2597074)
  * [Detecting and Characterizing Bots that Commit Code](https://dl.acm.org/doi/10.1145/3379597.3387478)
  * [Findings from GitHub: methods, datasets and limitations](https://ieeexplore.ieee.org/abstract/document/7832894)
-
+ * [Escaping the Time Pit: Pitfalls and Guidelines for Using Time-Based Git Data](https://ieeexplore.ieee.org/document/9463113)
 
 ## 1.1 Patches
 
@@ -228,7 +228,6 @@
  * [Confessions of a Worldly Software Miner](https://ieeexplore.ieee.org/abstract/document/7180061)
  * [Failure is a four-letter word: a parody in empirical research](https://dl.acm.org/doi/10.1145/2020390.2020395)
  * [Ethical Mining: A Case Study on MSR Mining Challenges](https://dl.acm.org/doi/10.1145/3379597.3387462)
- * [Escaping the Time Pit: Pitfalls and Guidelines for Using Time-Based Git Data](https://ieeexplore.ieee.org/document/9463113)
 
 # 15. Text Mining VCS and Issue Trackers
  * [Predicting Good Configurations for GitHub and Stack Overflow Topic Models](https://ieeexplore.ieee.org/document/8816780)
