@@ -223,6 +223,7 @@
  * [Synthesizing qualitative research in software engineering: a critical review](https://dl.acm.org/doi/10.1145/3180155.3180235)
 
 # 14. To always keep in mind 
+ * [Predicting Exploitation of Disclosed Software Vulnerabilities Using Open-source Data](https://doi.org/10.1145/3041008.3041009) -- Bad Practices in Machine Learning Model Setup in SE - "MIT Paper"
  * [The art and practice of data science pipelines: A comprehensive study of data science pipelines in theory, in-the-small, and in-the-large](https://dl.acm.org/doi/10.1145/3510003.3510057)
  * [Confessions of a Worldly Software Miner](https://ieeexplore.ieee.org/abstract/document/7180061)
  * [Failure is a four-letter word: a parody in empirical research](https://dl.acm.org/doi/10.1145/2020390.2020395)
