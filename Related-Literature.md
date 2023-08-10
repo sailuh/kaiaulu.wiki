@@ -6,6 +6,7 @@
  * [Findings from GitHub: methods, datasets and limitations](https://ieeexplore.ieee.org/abstract/document/7832894)
  * [Escaping the Time Pit: Pitfalls and Guidelines for Using Time-Based Git Data](https://ieeexplore.ieee.org/document/9463113)
  * [Sampling Projects in GitHub for MSR Studies](https://ieeexplore.ieee.org/document/9463094)
+ * [Replicating MSR: A study of the potential replicability of papers published in the Mining Software Repositories proceedings](https://ieeexplore.ieee.org/abstract/document/5463348)
 
 ## 1.1 Patches
 
