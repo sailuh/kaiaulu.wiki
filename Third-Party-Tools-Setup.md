@@ -7,7 +7,7 @@ The following is optional depending on the functionality you seek:
 ### Gitlog analysis 
 
  1. Create a py virtualenv (optional)
- 2. `pip3 install perceval=0.12.24` (using py virtualenv) or `pip install perceval=0.12.24`
+ 2. `pip3 install perceval==0.12.24` (using py virtualenv) or `pip install perceval=0.12.24`
  3. `which perceval` to get path of local installation and note this in `tools.yml`.
  4. Open vignettes/gitlog_showcase.Rmd or vignettes/churn_metrics.Rmd for examples and viz on gitlog analysis. 
  
