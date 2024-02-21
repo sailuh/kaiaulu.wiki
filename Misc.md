@@ -1,0 +1,1 @@
+ * Hide CodeCov GitHub Checks: https://docs.codecov.com/v4.6/docs/github-checks#:~:text=You%20can%20always%20just%20toggle%20them%20on%20and,on%20and%20off%20by%20pressing%20the%20%22a%22%20key. 
