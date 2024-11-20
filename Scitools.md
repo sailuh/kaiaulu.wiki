@@ -22,4 +22,4 @@ Languages:
 
 # Reference Typing
 
-Reference types between files or classes in projects differ by language. However, (here)[https://documentation.scitools.com/html/python/kinds.html] is Scitool's documentation on the entity and reference kinds of dependencies. For more information on your project's language, find the "<language> Reference Kinds" header.
+Reference types between files or classes in projects differ by language. However, [here](https://documentation.scitools.com/html/python/kinds.html) is Scitool's documentation on the entity and reference kinds of dependencies. For more information on your project's language, find the "<language> Reference Kinds" header.
