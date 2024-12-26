@@ -21,6 +21,7 @@ The following is optional depending on the functionality you seek:
 ### Dependency Analysis 
 
  1. Download [Depends release](https://github.com/multilang-depends/depends/releases/) (last tested on 0.96a)
+    1. Note depends 0.9.7. will not work as it adds "-file" suffixes to any filepath specified.
  2. Open the Depends folder, and note the `depends.jar` path in `tools.yml`. 
  3. See vignettes/depends_showcase.Rmd for examples and viz on file dependency analysis.  
  
